@@ -1,0 +1,45 @@
+{
+  "host": {
+    "anchor": "0.32.1",
+    "solana": "3.1.10",
+    "rust": "1.91.0",
+    "cargo": "1.91.0"
+  },
+  "build": {
+    "network": "mainnet",
+    "programId": "8qUU4WB83gbwM1JhzZFU4nwgN1Qz2khutLfFsu9EGU5P",
+    "mintInputs": "supported-mints/supported.json",
+    "release": {
+      "optLevel": "z",
+      "overflowChecks": true,
+      "lto": "fat",
+      "codegenUnits": 1,
+      "panic": "abort",
+      "strip": "debuginfo"
+    },
+    "buildOverride": {
+      "optLevel": 3,
+      "incremental": false,
+      "codegenUnits": 1
+    },
+    "sbfPlatformTools": {
+      "version": "v1.52",
+      "rust": "1.89.0",
+      "releaseAssets": {
+        "linuxAarch64": "sha256:b1f85b2ec47ef6d50f6683e3514bf46a95269503155178cdfb48bd694b331f98",
+        "linuxX8664": "sha256:8b3861e93daf085ec12b65c4fac374d9bec4587a3de16871da6b08ab0c1d907e",
+        "macosAarch64": "sha256:1727dfb31e833ce777d01e70cb4b3cebd26b376bf09d80527f02457d4cf6fd00",
+        "macosX8664": "sha256:1dd4f2b1f7b5316c2f1898f37c75ed495edaa083333349153fe955e5683791d1",
+        "windowsX8664": "sha256:81f4d06f705cbb6dbd827d85d555be11baca79c2b439e4c26056c867c5a8fc2b"
+      }
+    }
+  },
+  "comparison": {
+    "programAccount": "Program",
+    "programData": "ProgramData",
+    "payloadOffset": 45,
+    "padding": "remaining bytes after effective executable must be zero",
+    "snapshotHash": "sha256(full padded payload)",
+    "executableHash": "sha256(effective executable bytes)"
+  }
+}

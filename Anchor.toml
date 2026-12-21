@@ -1,0 +1,9 @@
+[workspace]
+members = ["programs/*"]
+
+[programs.mainnet]
+stafiel = "8qUU4WB83gbwM1JhzZFU4nwgN1Qz2khutLfFsu9EGU5P"
+
+[provider]
+cluster = "mainnet"
+wallet = ""
